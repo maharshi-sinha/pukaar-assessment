@@ -36,4 +36,18 @@ class AppValidators {
     }
     return null;
   }
+
+  static String? optionalNumber(String? value) {
+    if (value == null || value.isEmpty) {
+      return null;
+    }
+    final parsed = int.tryParse(value);
+    if (parsed == null) {
+      return 'Must be a valid number';
+    }
+    if (parsed < 0) {
+      return 'Cannot be negative';
+    }
+    return null;
+  }
 }

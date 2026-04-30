@@ -38,8 +38,7 @@ class TrackingView extends GetView<TrackingController> {
                 hint: 'e.g., 5000',
                 controller: controller.stepsController,
                 keyboardType: TextInputType.number,
-                validator: (val) =>
-                    AppValidators.number(val, 'Please enter steps'),
+                validator: AppValidators.optionalNumber,
               ),
               const SizedBox(height: 20),
 
@@ -48,8 +47,7 @@ class TrackingView extends GetView<TrackingController> {
                 hint: 'e.g., 8',
                 controller: controller.waterController,
                 keyboardType: TextInputType.number,
-                validator: (val) =>
-                    AppValidators.number(val, 'Please enter water amount'),
+                validator: AppValidators.optionalNumber,
               ),
               const SizedBox(height: 20),
 
